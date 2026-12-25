@@ -1,4 +1,4 @@
-<h1> Understanding the 9128 2025 (REEFSCAPE) Robot </h1>
+<h1> Understanding the 9128 2025 (REEFSCAPE) Robot: Subzero </h1>
 <br>
 <h2>Command-Based Structure</h2>
 For our programming, we chose to use a command-based structure. This type of code has three main components: subsystems, commands, and controllers.
